@@ -37,7 +37,7 @@ Shared epoll among all thread. Edge-triggered mode delivers events only when cha
 Have independent epoll instances in each worker. Dedicated acceptor thread assigns accepted clients to one of workers in a round-robin fashion via thread-safe `epoll_ctl_add()` into worker's epoll instance.
 
 Also Epoll loop can be very long and have performace issues that's why we use REACTOR_PATTERN. 
-![REACTOR](Pasted image 20260827184205)
+![REACTOR](Pasted image 20260827184205.png)
 [source](https://medium.com/codetodeploy/the-reactor-pattern-event-demultiplexing-and-synchronous-i-o-handling-7c373fe3c08e)
 
 ### Structs
