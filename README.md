@@ -1,6 +1,6 @@
 # http project
-The motivation for this project was purely educational. Implementation of http server allowed me to revise the material of Operating systems college course and C in general.
-
+The motivation for this project was purely educational. Implementation of minimal http server based on reactor design pattern and epoll allowed me to revise the material of Operating systems college course and C in general.
+Http server is not fully finished (GET ONLY), more important was full implementation and understanding of reactor design pattern.
 ## Build & run
 
 ```bash
